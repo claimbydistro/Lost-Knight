@@ -6,7 +6,7 @@
 
 ## 📖 About the Game
 
-**Lost Knight** is a 2D platformer adventure game developed using **Godot Engine 4.7**.
+**Lost Knight** is a 2D platformer adventure game developed using **Godot Engine 4.7**. Forked from [HERE](https://github.com/Hernandez712/KnightPlatformer)
 
 The game follows the journey of a knight who becomes lost after a devastating war. Separated from everything he once knew, he must travel through unfamiliar lands, overcome dangerous obstacles, and find his way back home.
 
