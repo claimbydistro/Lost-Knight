@@ -333,6 +333,7 @@ horizontal_alignment = 1
 [node name="Finish" type="Area2D" parent="." unique_id=1247388190]
 collision_mask = 2
 script = ExtResource("10_lbynx")
+next_scene_path = "res://scenes/stage3.tscn"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Finish" unique_id=969102239]
 position = Vector2(987, -163)
